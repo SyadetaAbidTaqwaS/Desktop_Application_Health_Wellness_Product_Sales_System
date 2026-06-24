@@ -1,0 +1,296 @@
+/* ==================================== */
+/* 1. POPUP ROOT SETTINGS               */
+/* ==================================== */
+.popup-root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #2e2e2e;
+    -fx-background-radius: 15px;
+    -fx-border-color: #4a4a4a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.6), 15, 0.0, 0, 5);
+}
+
+/* ==================================== */
+/* 2. HEADER STYLES                     */
+/* ==================================== */
+.header-title {
+    -fx-fill: #e0e0e0;
+    -fx-font-weight: bold;
+}
+
+.header-subtitle {
+    -fx-fill: #8d8d8d;
+    -fx-font-size: 13px;
+}
+
+/* ==================================== */
+/* 3. FORM GRID LAYOUT                  */
+/* ==================================== */
+.form-grid {
+    -fx-background-color: transparent;
+    -fx-hgap: 20px;
+    -fx-vgap: 15px;
+    -fx-padding: 10px 0;
+}
+
+.form-label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-weight: 500;
+    -fx-font-size: 14px;
+    -fx-alignment: center-left;
+    -fx-label-padding: 0 0 0 5px;
+}
+
+.form-textfield, .price-textfield {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: #e0e0e0;
+    -fx-prompt-text-fill: #8d8d8d;
+    -fx-border-color: #4a4a4a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px 0 0 8px;
+    -fx-background-radius: 8px 0 0 8px;
+    -fx-padding: 10px 15px;
+    -fx-font-size: 14px;
+}
+
+.form-textfield:focused, .price-textfield:focused {
+    -fx-border-color: #98e094;
+    -fx-background-color: #404040;
+}
+
+.form-textfield:hover, .price-textfield:hover {
+    -fx-border-color: #5a5a5a;
+}
+
+/* Currency label for price field */
+.currency-label {
+    -fx-text-fill: #98e094;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 0 10px 5px;
+}
+
+/* ==================================== */
+/* 6. COMBOBOX STYLES (EDITABLE)        */
+/* ==================================== */
+.form-combobox {
+    -fx-background-color: #3a3a3a;
+    -fx-border-color: #4a4a4a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px 0 0 8px;
+    -fx-background-radius: 8px 0 0 8px;
+    -fx-padding: 0;
+    -fx-font-size: 14px;
+}
+
+/* Text field inside editable ComboBox */
+.form-combobox .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e0e0e0;
+    -fx-prompt-text-fill: #8d8d8d;
+    -fx-border-color: transparent;
+    -fx-padding: 10px 15px;
+}
+
+.form-combobox .arrow-button {
+    -fx-background-color: #4a4a4a;
+    -fx-border-color: transparent;
+    -fx-border-radius: 0 8px 8px 0;
+    -fx-padding: 0 10px;
+}
+
+.form-combobox .arrow {
+    -fx-background-color: #e0e0e0;
+}
+
+/* Dropdown list styling */
+.form-combobox .list-view {
+    -fx-background-color: #3a3a3a;
+    -fx-border-color: #4a4a4a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 5, 0.0, 0, 3);
+}
+
+.form-combobox .list-cell {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 10px 15px;
+}
+
+.form-combobox .list-cell:hover {
+    -fx-background-color: #4a4a4a;
+}
+
+.form-combobox .list-cell:selected {
+    -fx-background-color: #2c5e2e;
+    -fx-text-fill: #98ff98;
+}
+
+/* Focus states for editable ComboBox */
+.form-combobox:focused {
+    -fx-border-color: #98e094;
+}
+
+.form-combobox .text-field:focused {
+    -fx-border-color: transparent;
+    -fx-background-color: #404040;
+}
+
+/* ComboBox when dropdown is showing */
+.form-combobox:showing {
+    -fx-border-color: #98e094;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px 8px 0 0;
+}
+
+/* Special styling for editable ComboBox text area */
+.form-combobox > .text-field {
+    -fx-background-insets: 0;
+    -fx-background-radius: 8px 0 0 8px;
+}
+
+/* ==================================== */
+/* 7. REQUIRED NOTE                     */
+/* ==================================== */
+.required-note {
+    -fx-padding: 5px 0 10px 0;
+}
+
+.required-star {
+    -fx-fill: #ff6b6b;
+    -fx-font-weight: bold;
+}
+
+.required-text {
+    -fx-fill: #8d8d8d;
+    -fx-font-size: 12px;
+}
+
+/* ==================================== */
+/* 8. BUTTON STYLES                     */
+/* ==================================== */
+.button-container {
+    -fx-padding: 10px 0 0 0;
+}
+
+.save-button {
+    -fx-background-color: #2c5e2e;
+    -fx-text-fill: #98ff98;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px;
+    -fx-cursor: hand;
+    -fx-font-size: 12px;
+}
+
+.save-button:hover {
+    -fx-background-color: #3c7e3f;
+    -fx-effect: dropshadow(three-pass-box, rgba(152, 255, 152, 0.3), 5, 0.0, 0, 2);
+}
+
+.save-button:pressed {
+    -fx-background-color: #1a4d1d;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.save-button:disabled {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: #8d8d8d;
+    -fx-cursor: default;
+}
+
+.cancel-button {
+    -fx-background-color: #5a5a5a;
+    -fx-text-fill: #e0e0e0;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-font-weight: 500;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+}
+
+.cancel-button:hover {
+    -fx-background-color: #6a6a6a;
+    -fx-effect: dropshadow(three-pass-box, rgba(224, 224, 224, 0.2), 5, 0.0, 0, 2);
+}
+
+.cancel-button:pressed {
+    -fx-background-color: #4a4a4a;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* ==================================== */
+/* 9. VALIDATION STYLES                 */
+/* ==================================== */
+.error-field {
+    -fx-border-color: #ff6b6b !important;
+    -fx-border-width: 2px !important;
+}
+
+.error-label {
+    -fx-text-fill: #ff6b6b;
+    -fx-font-size: 12px;
+}
+
+/* ==================================== */
+/* 10. RESPONSIVE STYLES                */
+/* ==================================== */
+/* Untuk layar kecil */
+
+/* ==================================== */
+/* 11. ANIMATION EFFECTS                */
+/* ==================================== */
+.form-textfield, .price-textfield, .form-combobox, .save-button, .cancel-button {
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+/* ==================================== */
+/* 12. ACCESSIBILITY                    */
+/* ==================================== */
+.save-button:focused, .cancel-button:focused {
+    -fx-border-color: #98e094;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+}
+
+.form-textfield:focused, .price-textfield:focused, .form-combobox:focused {
+    -fx-effect: dropshadow(three-pass-box, rgba(152, 224, 148, 0.2), 5, 0.0, 0, 0);
+}
+
+/* ==================================== */
+/* 13. PLACEHOLDER STYLES               */
+/* ==================================== */
+.form-combobox .list-cell:empty {
+    -fx-text-fill: #8d8d8d;
+}
+
+/* Placeholder text in editable ComboBox text field */
+.form-combobox .text-field .prompt-text {
+    -fx-fill: #8d8d8d;
+}
+
+/* ==================================== */
+/* 14. GRID CELL ALIGNMENT              */
+/* ==================================== */
+.form-grid .label {
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 5px;
+}
+
+/* ==================================== */
+/* 15. COMBOBOX ARROW BUTTON HOVER      */
+/* ==================================== */
+.form-combobox .arrow-button:hover {
+    -fx-background-color: #5a5a5a;
+}
+
+.form-combobox .arrow-button:pressed {
+    -fx-background-color: #3a3a3a;
+}

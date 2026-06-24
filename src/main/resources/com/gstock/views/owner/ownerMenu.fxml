@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<VBox prefHeight="393.0" prefWidth="279.0" styleClass="root" stylesheets="@../../style/owner/ownerMenu.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gstock.controllers.owner.OwnerMenuController">
+   <children>
+      <AnchorPane styleClass="sidebar-vbox" VBox.vgrow="ALWAYS">
+         <children>
+            <VBox alignment="CENTER" prefHeight="114.0" styleClass="sidebar-header" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <Text id="subtitle" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="sidebar-header-title" text="G-STOCK" />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="sidebar-header-subtitle" text="ADMIN PANEL" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER_LEFT" styleClass="sidebar-button-container" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="114.0">
+               <children>
+                  <Button fx:id="dashboard_btn" mnemonicParsing="false" text="Dashboard" VBox.vgrow="ALWAYS">
+                     <graphic>
+                        <FontAwesomeIconView glyphName="HOME" size="20" styleClass="sidebar-icon" />
+                     </graphic>
+                  </Button>
+                  <Button id="product" fx:id="product_btn" mnemonicParsing="false" text="Products" VBox.vgrow="ALWAYS">
+                     <graphic>
+                        <FontAwesomeIconView glyphName="CUBE" size="20" styleClass="sidebar-icon" />
+                     </graphic>
+                  </Button>
+                  <Button id="transaction" fx:id="transaction_btn" mnemonicParsing="false" text="Transactions" VBox.vgrow="ALWAYS">
+                     <graphic>
+                        <FontAwesomeIconView glyphName="DOLLAR" size="20" styleClass="sidebar-icon" />
+                     </graphic>
+                  </Button>
+                  <Button id="profile" fx:id="profile_btn" mnemonicParsing="false" text="Profile" VBox.vgrow="ALWAYS">
+                     <graphic>
+                        <FontAwesomeIconView glyphName="USER" size="20" styleClass="sidebar-icon" />
+                     </graphic>
+                  </Button>
+                  <!-- Tombol Logout ditambahkan di sini -->
+                  <Button fx:id="logout_btn" mnemonicParsing="false" text="Logout" VBox.vgrow="ALWAYS">
+                     <graphic>
+                        <FontAwesomeIconView glyphName="SIGN_OUT" size="20" styleClass="sidebar-icon" />
+                     </graphic>
+                  </Button>
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+   </children>
+</VBox>

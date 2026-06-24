@@ -1,0 +1,184 @@
+/* ==================================== */
+/* 1. ROOT & GENERAL SETTINGS           */
+/* ==================================== */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #252525; 
+}
+
+/* ==================================== */
+/* 2. HEADER & TITLE STYLES             */
+/* ==================================== */
+#header-title {
+    -fx-font-size: 2em;
+    -fx-font-weight: bold;
+    -fx-fill: #e0e0e0;
+}
+
+#header-subtitle{
+    -fx-font-size: 1em;
+    -fx-fill: #8d8d8d;
+}
+
+.transaction-title .title-text {
+    -fx-font-size: 1.5em; 
+    -fx-font-weight: bold;
+    -fx-fill: #e0e0e0;
+}
+
+
+/* ==================================== */
+/* 3. CARD STYLES (Summary Metrics)     */
+/* ==================================== */
+.card-container {
+    -fx-spacing: 25px; 
+}
+
+/* Base style for individual cards */
+.card {
+    -fx-background-color: #2e2e2e; 
+    -fx-background-radius: 15px; 
+    -fx-padding: 20px;
+    -fx-alignment: center-left;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 10, 0.0, 0, 5); 
+}
+
+/* NEW: Icon Box Container Style */
+.card-icon {
+    -fx-background-color: #3a3a3a; /* Warna header/filler untuk kontras ringan */
+    -fx-background-radius: 10px;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+}
+
+/* NEW: Icon Color */
+.card-icon FontAwesomeIconView {
+    -fx-fill: #98e094; /* Menggunakan warna aksen utama Anda */
+}
+
+.card .card-label {
+    -fx-font-size: 1em;
+    -fx-fill: #8d8d8d; 
+}
+
+.card .card-value {
+    -fx-font-size: 22px; 
+    -fx-font-weight: bold;
+    -fx-text-fill: #e0e0e0; 
+}
+
+
+/* ==================================== */
+/* 4. SEARCH BAR STYLES                 */
+/* ==================================== */
+.search-container {
+    -fx-background-color: #2e2e2e;
+    -fx-background-radius: 20px;
+    -fx-border-color: #4a4a4a; 
+    -fx-border-radius: 20px;
+    -fx-spacing: 8px;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-prompt-text-fill: #8d8d8d;
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 0 5px;
+}
+
+.search-container FontAwesomeIconView {
+    -fx-fill: #8d8d8d;
+}
+
+
+/* ==================================== */
+/* 5. TABLEVIEW STYLES                  */
+/* ==================================== */
+.table-view {
+    -fx-grid-lines-visible: false;
+    -fx-background-color: #2e2e2e;
+    -fx-background-radius: 10px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 10px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 10, 0.0, 0, 5);
+}
+
+.table-view .column-header {
+    -fx-background-color: #3a3a3a;
+    -fx-background-radius: 10px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #3a3a3a;
+    -fx-background-radius: 10px 10px 0 0 ;
+    -fx-border-style: none;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-weight: bold;
+}
+
+/* Background baris ganjil */
+.table-view .table-row-cell:odd {
+    -fx-background-color: #2e2e2e; 
+}
+
+/* Background baris genap */
+.table-view .table-row-cell:even {
+    -fx-background-color: #343434;
+}
+
+.table-view .table-row-cell .table-cell {
+    -fx-border-color: transparent;
+    -fx-alignment: center; 
+    -fx-text-fill: #e0e0e0;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #1a4d1d; 
+    -fx-text-fill: white;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #8d8d8d;
+}
+
+.table-view .column-header-background .filler {
+    -fx-background-color: transparent;
+}
+
+
+/* ==================================== */
+/* 6. SCROLL BAR STYLES */
+/* ==================================== */
+.table-view .scroll-bar:vertical {
+    -fx-background-color: #333333;
+    -fx-pref-width: 8px;
+}
+
+.table-view .scroll-bar:vertical .thumb {
+    -fx-background-color: #666666;
+    -fx-background-insets: 0;
+    -fx-background-radius: 5px;
+    -fx-padding: 5px;
+}
+
+/* ==================================== */
+/* 7. DETAIL BUTTON STYLES              */
+/* ==================================== */
+.detail-btn {
+    -fx-background-color: #2c5e2e; 
+    -fx-text-fill: #98ff98; 
+    -fx-background-radius: 10px; 
+    -fx-border-radius: 10px;
+    -fx-background-insets: 0;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-padding: 4px 10px;
+    -fx-cursor: hand;
+}
+.detail-btn:hover {
+    -fx-background-color: #3c7e3f;
+}

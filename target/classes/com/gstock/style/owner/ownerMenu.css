@@ -1,0 +1,186 @@
+/* ==================================== */
+/* 1. ROOT & GENERAL SETTINGS           */
+/* ==================================== */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #252525;
+}
+
+/* ==================================== */
+/* 2. SIDEBAR CONTAINER                 */
+/* ==================================== */
+.sidebar-vbox {
+    -fx-background-color: #2e2e2e;
+    -fx-border-color: #3a3a3a;
+    -fx-border-width: 0 1px 0 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 8, 0.0, 0, 0);
+    -fx-min-width: 250px;
+    -fx-pref-width: 250px;
+    -fx-max-width: 250px;
+}
+
+/* ==================================== */
+/* 3. HEADER STYLES                     */
+/* ==================================== */
+.sidebar-header {
+    -fx-background-color: #353535;
+    -fx-padding: 25px 0;
+    -fx-min-height: 100px;
+    -fx-pref-height: 100px;
+    -fx-max-height: 100px;
+}
+
+.sidebar-header-title {
+    -fx-fill: #e8e8e8;
+    -fx-font-size: 1.6em;
+    -fx-font-weight: bold;
+}
+
+.sidebar-header-subtitle {
+    -fx-fill: #a8d8a5;
+    -fx-font-size: 0.8em;
+    -fx-font-weight: 500;
+}
+
+/* ==================================== */
+/* 4. BUTTON CONTAINER                  */
+/* ==================================== */
+.sidebar-button-container {
+    -fx-spacing: 5px;
+    -fx-padding: 15px;
+    -fx-background-color: transparent;
+}
+
+/* ==================================== */
+/* 5. BUTTON STYLES - RESPONSIVE        */
+/* ==================================== */
+.sidebar-button-container Button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d0d0d0;
+    -fx-font-size: 1em;
+    -fx-font-weight: 500;
+    -fx-min-height: 45px;
+    -fx-pref-height: 45px;
+    -fx-max-height: 45px;
+    -fx-alignment: center-left;
+    -fx-graphic-text-gap: 12px;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-content-display: left;
+    -fx-padding: 0 12px;
+}
+
+.sidebar-button-container Button:hover {
+    -fx-background-color: #383838;
+    -fx-text-fill: #a8d8a5;
+    -fx-effect: dropshadow(three-pass-box, rgba(168, 216, 165, 0.15), 4, 0.0, 0, 1);
+    -fx-translate-x: 3px;
+}
+
+.sidebar-button-container Button:selected,
+.sidebar-button-container Button:focused,
+.sidebar-button-container Button:active {
+    -fx-background-color: #385c39;
+    -fx-text-fill: #b8e8b5;
+    -fx-effect: dropshadow(three-pass-box, rgba(184, 232, 181, 0.2), 6, 0.0, 0, 1);
+}
+
+/* ==================================== */
+/* 6. ICON STYLES                       */
+/* ==================================== */
+.sidebar-icon {
+    -fx-fill: #9d9d9d;
+}
+
+.sidebar-button-container Button:hover .sidebar-icon {
+    -fx-fill: #a8d8a5;
+}
+
+.sidebar-button-container Button:selected .sidebar-icon,
+.sidebar-button-container Button:focused .sidebar-icon,
+.sidebar-button-container Button:active .sidebar-icon {
+    -fx-fill: #b8e8b5;
+}
+
+/* ==================================== */
+/* 8. SMOOTH TRANSITIONS                */
+/* ==================================== */
+.sidebar-button-container Button {
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+.sidebar-button-container Button:hover {
+    -fx-transition-duration: 0.15s;
+}
+
+/* ==================================== */
+/* 9. ACCESSIBILITY & FOCUS STATES      */
+/* ==================================== */
+.sidebar-button-container Button:focused {
+    -fx-border-color: #a8d8a5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-color: #385c39;
+}
+
+/* High contrast mode support */
+.sidebar-button-container Button.contrast {
+    -fx-border-color: #ffffff;
+    -fx-border-width: 1px;
+}
+
+/* ==================================== */
+/* 10. ACTIVE STATE ENHANCEMENTS        */
+/* ==================================== */
+.sidebar-button-container Button:active {
+    -fx-background-color: #358637;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+    -fx-effect: dropshadow(three-pass-box, rgba(168, 216, 165, 0.1), 3, 0.0, 0, 0);
+}
+
+/* ==================================== */
+/* 11. LOGOUT BUTTON SPECIFIC STYLES    */
+/* ==================================== */
+.sidebar-button-container #logout_btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d0d0d0;
+    -fx-font-size: 1em;
+    -fx-font-weight: 500;
+}
+
+.sidebar-button-container #logout_btn:hover {
+    -fx-background-color: #5e2c2c; /* Warna merah gelap untuk hover logout */
+    -fx-text-fill: #ff9898; /* Warna merah muda untuk teks logout */
+}
+
+.sidebar-button-container #logout_btn:hover .sidebar-icon {
+    -fx-fill: #ff9898; /* Warna merah muda untuk icon logout */
+}
+
+.sidebar-button-container #logout_btn:selected,
+.sidebar-button-container #logout_btn:focused,
+.sidebar-button-container #logout_btn:active {
+    -fx-background-color: #7e3f3f; /* Warna merah medium untuk active state */
+    -fx-text-fill: #ffb8b8; /* Warna merah lebih terang untuk active state */
+}
+
+.sidebar-button-container #logout_btn:selected .sidebar-icon,
+.sidebar-button-container #logout_btn:focused .sidebar-icon,
+.sidebar-button-container #logout_btn:active .sidebar-icon {
+    -fx-fill: #ffb8b8; /* Warna merah lebih terang untuk icon active state */
+}
+
+/* Spacing khusus untuk logout agar sedikit terpisah */
+.sidebar-button-container {
+    -fx-spacing: 5px;
+}
+
+/* Margin atas untuk logout button agar sedikit terpisah dari tombol lainnya */
+.sidebar-button-container #logout_btn {
+    -fx-margin: 10px 0 0 0;
+}

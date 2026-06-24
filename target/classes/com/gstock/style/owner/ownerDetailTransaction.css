@@ -1,0 +1,196 @@
+/* ==================================== */
+/* 1. POPUP ROOT SETTINGS               */
+/* ==================================== */
+.root {
+    -fx-background-color: transparent; 
+    -fx-background-radius: 15px;
+}
+
+.popup-root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #2e2e2e;
+    -fx-background-radius: 15px;
+    -fx-border-color: #4a4a4a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.6), 15, 0.0, 0, 5);
+}
+
+/* ==================================== */
+/* 2. HEADER STYLES                     */
+/* ==================================== */
+.header-title {
+    -fx-padding: 10px 0;
+}
+
+.header-main-text {
+    -fx-fill: #e0e0e0;
+    -fx-font-weight: bold;
+}
+
+/* ==================================== */
+/* 3. TRANSACTION INFO STYLES           */
+/* ==================================== */
+.transaction-info {
+    -fx-padding: 5px 0;
+}
+
+.info-label {
+    -fx-fill: #8d8d8d;
+    -fx-font-weight: 500;
+}
+
+.info-value {
+    -fx-fill: #98e094;
+    -fx-font-weight: bold;
+}
+
+/* ==================================== */
+/* 4. SEPARATOR LINE                    */
+/* ==================================== */
+.line-spacing {
+    -fx-stroke: #4a4a4a;
+    -fx-stroke-width: 1px;
+}
+
+/* ==================================== */
+/* 5. DETAIL TABLE STYLES               */
+/* ==================================== */
+.detail-table {
+    -fx-grid-lines-visible: false;
+    -fx-background-color: #252525;
+    -fx-background-radius: 10px;
+    -fx-border-color: #3a3a3a;
+    -fx-border-radius: 10px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 8, 0.0, 0, 3);
+}
+
+.detail-table .column-header-background {
+    -fx-background-color: #3a3a3a;
+    -fx-background-radius: 10px 10px 0 0;
+    -fx-border-style: none;
+    -fx-padding: 0;
+}
+
+.detail-table .column-header-background .filler {
+    -fx-background-color: transparent;
+}
+
+.detail-table .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-pref-height: 40px;
+}
+
+.detail-table .column-header .label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-font-size: 13px;
+}
+
+/* Background baris ganjil */
+.detail-table .table-row-cell:odd {
+    -fx-background-color: #252525;
+}
+
+/* Background baris genap */
+.detail-table .table-row-cell:even {
+    -fx-background-color: #2a2a2a;
+}
+
+.detail-table .table-row-cell {
+    -fx-pref-height: 35px;
+    -fx-min-height: 35px;
+    -fx-max-height: 35px;
+}
+
+.detail-table .table-row-cell .table-cell {
+    -fx-border-color: transparent;
+    -fx-alignment: center;
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 5px;
+    -fx-font-size: 13px;
+}
+
+.detail-table .table-row-cell:hover {
+    -fx-background-color: #3a3a3a;
+}
+
+.detail-table .placeholder .label {
+    -fx-text-fill: #8d8d8d;
+}
+
+/* ==================================== */
+/* 6. SCROLL BAR STYLES                 */
+/* ==================================== */
+.detail-table .scroll-bar:vertical {
+    -fx-background-color: #333333;
+    -fx-pref-width: 6px;
+}
+
+.detail-table .scroll-bar:vertical .thumb {
+    -fx-background-color: #666666;
+    -fx-background-insets: 0;
+    -fx-background-radius: 3px;
+}
+
+.detail-table .scroll-bar:horizontal {
+    -fx-background-color: #333333;
+    -fx-pref-height: 6px;
+}
+
+.detail-table .scroll-bar:horizontal .thumb {
+    -fx-background-color: #666666;
+    -fx-background-insets: 0;
+    -fx-background-radius: 3px;
+}
+
+
+/* ==================================== */
+/* 7. CLOSE BUTTON STYLES               */
+/* ==================================== */
+.footer-section {
+    -fx-padding: 15px 0 5px 0;
+}
+
+.close-button {
+    -fx-background-color: #2c5e2e;
+    -fx-text-fill: #98ff98;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 20px;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-min-width: 80px;
+}
+
+.close-button:hover {
+    -fx-background-color: #3c7e3f;
+    -fx-effect: dropshadow(three-pass-box, rgba(152, 255, 152, 0.3), 5, 0.0, 0, 2);
+}
+
+.close-button:pressed {
+    -fx-background-color: #1a4d1d;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.close-button:focused {
+    -fx-border-color: #98e094;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+}
+
+/* ==================================== */
+/* 9. ANIMATION EFFECTS                 */
+/* ==================================== */
+.close-button {
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+.detail-table .table-row-cell {
+    -fx-transition: background-color 0.2s ease;
+}

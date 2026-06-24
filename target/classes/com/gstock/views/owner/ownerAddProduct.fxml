@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="popup" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="500.0" styleClass="popup-root" stylesheets="@../../style/owner/ownerAddProduct.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox spacing="20.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+         <children>
+            <!-- Header Section -->
+            <VBox spacing="5.0">
+               <children>
+                  <Text fx:id="title" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="header-title" text="Tambah Produk Baru">
+                     <font>
+                        <Font name="System Bold" size="20.0" />
+                     </font>
+                  </Text>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="header-subtitle" text="Isi form berikut untuk menambahkan produk baru ke sistem" />
+               </children>
+            </VBox>
+            
+            <!-- Form Section -->
+            <GridPane styleClass="form-grid" VBox.vgrow="ALWAYS">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="180.0" minWidth="150.0" prefWidth="150.0" />
+                  <ColumnConstraints hgrow="ALWAYS" maxWidth="500.0" minWidth="300.0" prefWidth="300.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="50.0" prefHeight="50.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="50.0" prefHeight="50.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="50.0" prefHeight="50.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="50.0" prefHeight="50.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               
+               <!-- Nama Produk -->
+               <Label styleClass="form-label" text="Nama Produk *" GridPane.rowIndex="0" />
+               <TextField fx:id="f_product_name" prefHeight="41.0" prefWidth="288.0" promptText="Masukkan nama produk" styleClass="form-textfield" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+               
+               <!-- Harga -->
+               <Label styleClass="form-label" text="Harga *" GridPane.rowIndex="1" />
+               <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="284.0" spacing="5.0" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                  <children>
+                     <Label styleClass="currency-label" text="Rp" />
+                     <TextField fx:id="f_price" promptText="0" styleClass="price-textfield" HBox.hgrow="ALWAYS" />
+                  </children>
+               </HBox>
+               
+               <!-- Stok Awal -->
+               <Label styleClass="form-label" text="Stok Awal *" GridPane.rowIndex="2" />
+               <TextField fx:id="f_stock" promptText="0" styleClass="form-textfield" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+               
+               <!-- Kategori -->
+               <Label styleClass="form-label" text="Kategori *" GridPane.rowIndex="3" />
+               <ComboBox fx:id="cb_category" editable="true" prefHeight="43.0" prefWidth="315.0" promptText="Pilih kategori" styleClass="form-combobox" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            </GridPane>
+            
+            <!-- Required Note -->
+            <HBox alignment="CENTER_LEFT" styleClass="required-note">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="required-star" text="* " />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="required-text" text="Wajib diisi" />
+                  <Pane prefHeight="31.0" prefWidth="166.0" />
+                  <Button fx:id="cancel_btn" mnemonicParsing="false" prefHeight="31.0" prefWidth="90.0" styleClass="cancel-button" text="Batal" />
+                  <Pane layoutX="75.0" layoutY="15.0" prefHeight="31.0" prefWidth="17.0" />
+                  <Button fx:id="save_btn" mnemonicParsing="false" prefHeight="31.0" prefWidth="90.0" styleClass="save-button" text="Simpan" />
+               </children>
+            </HBox>
+            
+            <!-- Button Section -->
+            <HBox alignment="CENTER_RIGHT" spacing="15.0" styleClass="button-container" />
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </VBox>
+   </children>
+</AnchorPane>

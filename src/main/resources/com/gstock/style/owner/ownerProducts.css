@@ -1,0 +1,286 @@
+/* ==================================== */
+/* 1. ROOT & GENERAL SETTINGS           */
+/* ==================================== */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #252525;
+}
+
+/* ==================================== */
+/* 2. HEADER & TITLE STYLES             */
+/* ==================================== */
+#header-title {
+    -fx-font-size: 2em;
+    -fx-font-weight: bold;
+    -fx-fill: #e0e0e0;
+}
+
+#header-subtitle {
+    -fx-font-size: 1em;
+    -fx-fill: #8d8d8d;
+}
+
+/* ==================================== */
+/* 3. ACTION BAR STYLES                 */
+/* ==================================== */
+
+/* ==================================== */
+/* 4. BUTTON STYLES                     */
+/* ==================================== */
+.add-product-btn {
+    -fx-background-color: #1cb821;
+    -fx-text-fill: #d7f5d7;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-background-insets: 0;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px;
+    -fx-cursor: hand;
+}
+
+.add-product-btn:hover {
+    -fx-background-color: #3c7e3f;
+    -fx-effect: dropshadow(three-pass-box, rgba(152, 255, 152, 0.3), 5, 0.0, 0, 2);
+}
+
+.add-product-btn:pressed {
+    -fx-background-color: #1a4d1d;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* ==================================== */
+/* 5. SEARCH BAR STYLES                 */
+/* ==================================== */
+.search-container {
+    -fx-background-color: #2e2e2e;
+    -fx-background-radius: 20px;
+    -fx-border-color: #4a4a4a;
+    -fx-border-radius: 20px;
+    -fx-spacing: 8px;
+    -fx-alignment: center-left;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-prompt-text-fill: #8d8d8d;
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 3px 0;
+}
+
+.search-icon {
+    -fx-fill: #8d8d8d;
+}
+
+.search-container:hover {
+    -fx-border-color: #5a5a5a;
+}
+
+.search-field:focused {
+    -fx-prompt-text-fill: transparent;
+}
+
+/* ==================================== */
+/* 6. TABLEVIEW STYLES                  */
+/* ==================================== */
+.table-view {
+    -fx-grid-lines-visible: false;
+    -fx-background-color: #2e2e2e;
+    -fx-background-radius: 10px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 10px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 10, 0.0, 0, 5);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #3a3a3a;
+    -fx-background-radius: 10px 10px 0 0;
+    -fx-border-style: none;
+    -fx-padding: 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-pref-height: 45px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-font-size: 13px;
+}
+
+/* Background baris ganjil */
+.table-view .table-row-cell:odd {
+    -fx-background-color: #2e2e2e;
+}
+
+/* Background baris genap */
+.table-view .table-row-cell:even {
+    -fx-background-color: #343434;
+}
+
+.table-view .table-row-cell {
+    -fx-pref-height: 40px;
+    -fx-min-height: 40px;
+    -fx-max-height: 40px;
+}
+
+.table-view .table-row-cell .table-cell {
+    -fx-border-color: transparent;
+    -fx-alignment: center;
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 8px 5px;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #1a4d1d;
+    -fx-text-fill: white;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #3a3a3a;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #8d8d8d;
+}
+
+.table-view .column-header-background .filler {
+    -fx-background-color: transparent;
+}
+
+/* ==================================== */
+/* 7. SCROLL BAR STYLES                 */
+/* ==================================== */
+.table-view .scroll-bar:vertical {
+    -fx-background-color: #333333;
+    -fx-pref-width: 8px;
+}
+
+.table-view .scroll-bar:vertical .thumb {
+    -fx-background-color: #666666;
+    -fx-background-insets: 0;
+    -fx-background-radius: 5px;
+}
+
+.table-view .scroll-bar:horizontal {
+    -fx-background-color: #333333;
+    -fx-pref-height: 8px;
+}
+
+.table-view .scroll-bar:horizontal .thumb {
+    -fx-background-color: #666666;
+    -fx-background-insets: 0;
+    -fx-background-radius: 5px;
+}
+
+/* ==================================== */
+/* 8. ACTION BUTTONS IN TABLE           */
+/* ==================================== */
+.action-btn {
+    -fx-background-color: #2c5e2e;
+    -fx-text-fill: #98ff98;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-padding: 5px 12px;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-border-width: 0;
+}
+
+.action-btn:hover {
+    -fx-background-color: #3c7e3f;
+}
+
+.edit-btn {
+    -fx-background-color: #2c5e2e;
+    -fx-text-fill: #98ff98;
+}
+
+.delete-btn {
+    -fx-background-color: #5e2c2c;
+    -fx-text-fill: #ff9898;
+}
+
+.delete-btn:hover {
+    -fx-background-color: #7e3f3f;
+}
+
+/* ==================================== */
+/* 9. ACTION ICONS IN TABLE             */
+/* ==================================== */
+.action-icons-container {
+    -fx-spacing: 10px;
+    -fx-alignment: center;
+    -fx-padding: 0 5px;
+}
+
+.edit-icon {
+    -fx-fill: #98e094;
+    -fx-cursor: hand;
+    -glyph-size: 16px;
+    -fx-padding: 5px;
+    -fx-background-radius: 5px;
+    -fx-background-color: transparent;
+}
+
+.edit-icon:hover {
+    -fx-fill: #b8e8b5;
+    -fx-background-color: rgba(152, 224, 148, 0.1);
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.delete-icon {
+    -fx-fill: #ff6b6b;
+    -fx-cursor: hand;
+    -glyph-size: 16px;
+    -fx-padding: 5px;
+    -fx-background-radius: 5px;
+    -fx-background-color: transparent;
+}
+
+.delete-icon:hover {
+    -fx-fill: #ff5252;
+    -fx-background-color: rgba(255, 107, 107, 0.1);
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+/* Tooltip styling untuk icon */
+.tooltip {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 12px;
+    -fx-background-radius: 5px;
+    -fx-border-color: #4a4a4a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px 10px;
+}
+
+/* Animation for icons */
+.edit-icon, .delete-icon {
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+/* ==================================== */
+/* 10. ACCESSIBILITY & FOCUS STATES     */
+/* ==================================== */
+.table-view:focused {
+    -fx-border-color: #98e094;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+}
+
+.add-product-btn:focused {
+    -fx-border-color: #98e094;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+}

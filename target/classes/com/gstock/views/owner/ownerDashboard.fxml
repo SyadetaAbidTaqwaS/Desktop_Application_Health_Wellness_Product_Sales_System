@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane minWidth="-Infinity" prefHeight="700.0" prefWidth="1000.0" styleClass="root" stylesheets="@../../style/owner/ownerDashboard.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gstock.controllers.owner.OwnerDashboardController">
+   <children>
+      <VBox spacing="30.0" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="40.0" AnchorPane.topAnchor="30.0">
+         <children>
+            <!-- Header Section -->
+            <VBox spacing="5.0">
+               <children>
+                  <Text id="header-title" fx:id="welcome_message" strokeType="OUTSIDE" strokeWidth="0.0">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                  </Text>
+                  <Text id="header-subtitle" strokeType="OUTSIDE" strokeWidth="0.0" text="Berikut adalah ringkasan performa toko Anda hari ini.">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Text>
+               </children>
+            </VBox>
+
+            <!-- Stats Cards -->
+            <HBox alignment="CENTER" spacing="25.0" styleClass="card-container">
+               <children>
+                  <VBox alignment="CENTER" styleClass="card" HBox.hgrow="ALWAYS">
+                     <children>
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                           <children>
+                              <VBox alignment="CENTER" styleClass="card-icon">
+                                 <children>
+                                    <FontAwesomeIconView glyphName="MONEY" size="25" />
+                                 </children>
+                              </VBox>
+                              <VBox>
+                                 <children>
+                                    <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="card-label" text="TOTAL REVENUE" />
+                                    <Label fx:id="total_revenue" styleClass="card-value" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+
+                  <VBox alignment="CENTER" styleClass="card" HBox.hgrow="ALWAYS">
+                     <children>
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                           <children>
+                              <VBox alignment="CENTER" styleClass="card-icon">
+                                 <children>
+                                    <FontAwesomeIconView glyphName="SHOPPING_CART" size="25" />
+                                 </children>
+                              </VBox>
+                              <VBox>
+                                 <children>
+                                    <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="card-label" text="ITEMS SOLD" />
+                                    <Label fx:id="total_item_sold" styleClass="card-value" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+
+                  <VBox alignment="CENTER" styleClass="card" HBox.hgrow="ALWAYS">
+                     <children>
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                           <children>
+                              <VBox alignment="CENTER" styleClass="card-icon">
+                                 <children>
+                                    <FontAwesomeIconView glyphName="CUBE" size="25" />
+                                 </children>
+                              </VBox>
+                              <VBox>
+                                 <children>
+                                    <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="card-label" text="CURRENT STOCK" />
+                                    <Label fx:id="total_stok" styleClass="card-value" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+
+            <!-- Chart Section -->
+            <VBox spacing="15.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <HBox alignment="CENTER_LEFT" styleClass="chart-title">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="title-text" text="Sales Performance" />
+                     </children>
+                  </HBox>
+                  <LineChart fx:id="transactionChart" styleClass="line-chart">
+                     <xAxis>
+                        <CategoryAxis />
+                     </xAxis>
+                     <yAxis>
+                        <NumberAxis side="LEFT" />
+                     </yAxis>
+                  </LineChart>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

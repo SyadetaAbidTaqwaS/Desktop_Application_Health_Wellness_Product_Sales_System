@@ -1,0 +1,185 @@
+/* ==================================== */
+/* 1. ROOT & GENERAL SETTINGS           */
+/* ==================================== */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #252525;
+}
+
+/* ==================================== */
+/* 2. HEADER & TITLE STYLES             */
+/* ==================================== */
+#header-title {
+    -fx-font-size: 2em;
+    -fx-font-weight: bold;
+    -fx-fill: #e0e0e0;
+}
+
+#header-subtitle {
+    -fx-font-size: 1em;
+    -fx-fill: #8d8d8d;
+}
+
+.chart-title .title-text {
+    -fx-font-size: 1.5em;
+    -fx-font-weight: bold;
+    -fx-fill: #e0e0e0;
+}
+
+/* ==================================== */
+/* 3. CARD STYLES (Summary Metrics)     */
+/* ==================================== */
+.card-container {
+    -fx-spacing: 25px;
+}
+
+/* Base style for individual cards */
+.card {
+    -fx-background-color: #2e2e2e;
+    -fx-background-radius: 15px;
+    -fx-padding: 20px;
+    -fx-alignment: center-left;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 10, 0.0, 0, 5);
+    -fx-min-height: 120px;
+}
+
+/* Icon Box Container Style */
+.card-icon {
+    -fx-background-color: #3a3a3a;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-alignment: center;
+}
+
+/* Icon Color */
+.card-icon FontAwesomeIconView {
+    -fx-fill: #98e094;
+}
+
+.card-label {
+    -fx-font-size: 1em;
+    -fx-fill: #8d8d8d;
+}
+
+.card-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* ==================================== */
+/* 4. LINE CHART STYLES                 */
+/* ==================================== */
+.line-chart {
+    -fx-background-color: #2e2e2e;
+    -fx-background-radius: 15px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 10, 0.0, 0, 5);
+    -fx-padding: 20px;
+}
+
+/* Chart Background */
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+/* Chart Title */
+.chart-title {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Axis Styling */
+.axis {
+    -fx-tick-label-fill: #8d8d8d;
+    -fx-tick-length: 5;
+    -fx-minor-tick-length: 3;
+}
+
+.axis-label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.axis-tick-mark {
+    -fx-stroke: #5a5a5a;
+}
+
+.axis-minor-tick-mark {
+    -fx-stroke: #4a4a4a;
+}
+
+/* Axis Line */
+.axis:bottom > .axis-tick-mark,
+.axis:left > .axis-tick-mark {
+    -fx-stroke: #5a5a5a;
+}
+
+/* Grid Lines */
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines {
+    -fx-stroke: #3a3a3a;
+    -fx-stroke-dash-array: 5 5;
+}
+
+/* Legend */
+.chart-legend {
+    -fx-background-color: transparent;
+    -fx-border-color: #4a4a4a;
+    -fx-border-radius: 5px;
+    -fx-padding: 10px;
+}
+
+.chart-legend-item {
+    -fx-text-fill: #e0e0e0;
+}
+
+.chart-legend-item-symbol {
+    -fx-background-radius: 3px;
+}
+
+/* Line Series */
+.default-color0.chart-series-line {
+    -fx-stroke: #98e094;
+    -fx-stroke-width: 2px;
+}
+
+.default-color0.chart-line-symbol {
+    -fx-background-color: #98e094, #2e2e2e;
+    -fx-background-insets: 0, 2;
+    -fx-background-radius: 5px;
+    -fx-padding: 5px;
+}
+
+/* Hover effect on data points */
+.default-color0.chart-line-symbol:hover {
+    -fx-background-color: #b8e8b5, #2e2e2e;
+    -fx-scale-x: 1.2;
+    -fx-scale-y: 1.2;
+}
+
+/* ==================================== */
+/* 6. ACCESSIBILITY & FOCUS STATES      */
+/* ==================================== */
+.card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(152, 224, 148, 0.3), 12, 0.0, 0, 5);
+    -fx-translate-y: -2px;
+}
+
+.card:focused {
+    -fx-border-color: #98e094;
+    -fx-border-width: 2px;
+    -fx-border-radius: 15px;
+}
+
+/* ==================================== */
+/* 7. ANIMATION EFFECTS                 */
+/* ==================================== */
+.card {
+    -fx-transition: all 0.3s ease;
+}
+
+.card:hover {
+    -fx-transition-duration: 0.2s;
+}

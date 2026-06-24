@@ -1,0 +1,77 @@
+#mainCard {
+    -fx-background-color: #252525; 
+    -fx-background-radius: 10px;
+    
+    -fx-border-color: linear-gradient(to right, #00c6ff, #00ff87);
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, #00c6ff, 15, 0, 0, 0);
+}
+
+.root {
+    -fx-background-color: #1a1a1a;
+}
+
+.login-form-panel {
+    -fx-padding: 50px;
+    -fx-alignment: center-left;
+    -fx-background-color: transparent;
+}
+
+.title-main {
+    -fx-font-family: "Inter", sans-serif;
+    -fx-font-size: 26px;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.title-sub {
+    -fx-font-family: "Inter", sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #9a9a9a;
+    -fx-padding: 0 0 10px 0;
+}
+
+.label-small {
+    -fx-font-family: "Inter", sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: #707070;
+}
+
+.text-field, .password-field {
+    -fx-font-size: 14px;
+    -fx-background-color: #1a1a1a; 
+    -fx-prompt-text-fill: #707070;
+    -fx-text-fill: #ffffff; 
+    -fx-border-color: #4b4b7a; 
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 10px 15px;
+    -fx-min-width: 300px;
+}
+
+.input-container {
+    -fx-spacing: 10px;
+    -fx-alignment: center-left;
+    -fx-max-width: 300px;
+}
+
+.button-login {
+    -fx-font-family: "Inter", sans-serif;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-text-fill: #1a1a2e; 
+    -fx-padding: 12px 25px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px; 
+    -fx-cursor: hand;
+
+    -fx-background-color: linear-gradient(to right, #00ff87, #00c6ff);
+}
+
+.button-login:hover {
+    -fx-background-color: linear-gradient(to right, #00ffa0, #00eaff);
+    -fx-effect: dropshadow(gaussian, rgba(0, 255, 135, 0.7), 15, 0, 0, 0);
+}
